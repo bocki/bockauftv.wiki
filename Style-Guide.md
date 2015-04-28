@@ -7,7 +7,7 @@
 
 ##### "Weiterlesen..."
 
-* Titel 2: Ein anderer als der erste - Begrüßt den Leser im eigentlichen Artikel.
+* Titel 2: Kann länger sein als der ursprüngliche Titel, sonst einfach Titel 1 übernehmen
 * Nochmal ein kurzer Absatz (<350Zeichen?), der Lust auf den Rest macht... wer bis dahin nicht aufgegeben hat, wird den Rest - hoffentlich - auch lesen.
 
 * Pro Absatz zwischen 350 und 600 Zeichen, Richtwert. Ein (einzelner) Satz ist kein Absatz.
